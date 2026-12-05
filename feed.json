@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:45:00+00:00",
+  "updatedAt": "2026-12-05T19:47:47+00:00",
   "openings": [
     {
       "id": "anthropic-manager-sales-development-enterprise-5454142008",
@@ -88,12 +88,12 @@
       "oteText": "OTE range for this role is $135,000 - $169,500"
     },
     {
-      "id": "brex-outbound-sales-development-representative-8831517002",
+      "id": "brex-outbound-sales-development-representative-8814410002",
       "company": "Brex",
       "role": "Outbound Sales Development Representative",
       "roleFamily": "SDR",
-      "location": "Seattle, Washington, United States",
-      "url": "https://www.brex.com/careers/8831517002?gh_jid=8831517002",
+      "location": "San Francisco, California, United States",
+      "url": "https://www.brex.com/careers/8814410002?gh_jid=8814410002",
       "lookingFor": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and financ…",
       "companyBrief": "Brex opening listed on their Greenhouse board.",
       "postedAt": "2026-12-01",
@@ -105,12 +105,12 @@
       "oteText": "OTE range for this role is $82,535 - $92,852 USD"
     },
     {
-      "id": "brex-outbound-sales-development-representative-8814410002",
+      "id": "brex-outbound-sales-development-representative-8831517002",
       "company": "Brex",
       "role": "Outbound Sales Development Representative",
       "roleFamily": "SDR",
-      "location": "San Francisco, California, United States",
-      "url": "https://www.brex.com/careers/8814410002?gh_jid=8814410002",
+      "location": "Seattle, Washington, United States",
+      "url": "https://www.brex.com/careers/8831517002?gh_jid=8831517002",
       "lookingFor": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and financ…",
       "companyBrief": "Brex opening listed on their Greenhouse board.",
       "postedAt": "2026-12-01",
@@ -291,7 +291,7 @@
       "url": "https://jobs.elastic.co/jobs?gh_jid=8233841&gh_jid=8233841",
       "lookingFor": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precisio…",
       "companyBrief": "Elastic opening listed on their Greenhouse board.",
-      "postedAt": "2026-10-01",
+      "postedAt": "2026-12-05",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
@@ -308,7 +308,7 @@
       "url": "https://jobs.elastic.co/jobs?gh_jid=8318605&gh_jid=8318605",
       "lookingFor": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precisio…",
       "companyBrief": "Elastic opening listed on their Greenhouse board.",
-      "postedAt": "2026-10-23",
+      "postedAt": "2026-12-05",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
@@ -2821,40 +2821,21 @@
       "oteText": "On Target Earnings (OTE) between $300,000 and $327,000/year (inclu"
     },
     {
-      "id": "brex-account-executive-small-business-8686667002",
+      "id": "brex-commercial-account-executive-8918262002",
       "company": "Brex",
-      "role": "Account Executive, Small Business",
+      "role": "Commercial Account Executive",
       "roleFamily": "AE",
-      "location": "San Francisco, California, United States",
-      "url": "https://www.brex.com/careers/8686667002?gh_jid=8686667002",
+      "location": "Seattle, Washington, United States",
+      "url": "https://www.brex.com/careers/8918262002?gh_jid=8918262002",
       "lookingFor": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and financ…",
       "companyBrief": "Brex opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-03",
-      "segment": "SMB",
+      "postedAt": "2026-12-01",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
         "title": "Director, AE"
       },
-      "oteText": "OTE range for this role is $122,026 - $152,533"
-    },
-    {
-      "id": "brex-account-executive-small-business-8688110002",
-      "company": "Brex",
-      "role": "Account Executive, Small Business",
-      "roleFamily": "AE",
-      "location": "New York, New York, United States",
-      "url": "https://www.brex.com/careers/8688110002?gh_jid=8688110002",
-      "lookingFor": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and financ…",
-      "companyBrief": "Brex opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-03",
-      "segment": "SMB",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "oteText": "OTE range for this role is $122,026 - $152,533"
+      "oteText": "OTE range for this role is $172,890 - $192,100"
     },
     {
       "id": "brex-commercial-account-executive-8918260002",
@@ -2891,21 +2872,40 @@
       "oteText": "OTE range for this role is $172,890 - $192,100"
     },
     {
-      "id": "brex-commercial-account-executive-8918262002",
+      "id": "brex-enterprise-account-executive-ii-7732133002",
       "company": "Brex",
-      "role": "Commercial Account Executive",
+      "role": "Enterprise Account Executive II",
       "roleFamily": "AE",
-      "location": "Seattle, Washington, United States",
-      "url": "https://www.brex.com/careers/8918262002?gh_jid=8918262002",
+      "location": "New York, New York, United States",
+      "url": "https://www.brex.com/careers/7732133002?gh_jid=7732133002",
       "lookingFor": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and financ…",
       "companyBrief": "Brex opening listed on their Greenhouse board.",
       "postedAt": "2026-12-01",
+      "segment": "Enterprise",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
         "title": "Director, AE"
       },
-      "oteText": "OTE range for this role is $172,890 - $192,100"
+      "oteText": "OTE range for this role is $294,000 - $325,000"
+    },
+    {
+      "id": "brex-enterprise-account-executive-ii-7732107002",
+      "company": "Brex",
+      "role": "Enterprise Account Executive II",
+      "roleFamily": "AE",
+      "location": "San Francisco, California, United States",
+      "url": "https://www.brex.com/careers/7732107002?gh_jid=7732107002",
+      "lookingFor": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and financ…",
+      "companyBrief": "Brex opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-01",
+      "segment": "Enterprise",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "oteText": "OTE range for this role in SF, NYC, SEA, is $294,00"
     },
     {
       "id": "carta-account-executive-emerging-8205819003",
@@ -3226,24 +3226,6 @@
       }
     },
     {
-      "id": "databricks-enterprise-account-executive-financial-services-8932854002",
-      "company": "Databricks",
-      "role": "Enterprise Account Executive - Financial Services",
-      "roleFamily": "AE",
-      "location": "Remote - New York",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932854002",
-      "lookingFor": "SLSQ128R164 As an Enterprise Account Executive at Databricks, you are a seasoned sales professional with experience selling to Financial Services accounts. You know how to sell innovation and change through customer vision expansion and can guide deals forward to compress decisi…",
-      "companyBrief": "Databricks opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-04",
-      "segment": "Enterprise",
-      "workplace": "remoteUS",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "oteText": "on-target earnings for commissionable roles"
-    },
-    {
       "id": "databricks-enterprise-account-executive-financial-services-8893596002",
       "company": "Databricks",
       "role": "Enterprise Account Executive - Financial Services",
@@ -3262,20 +3244,20 @@
       "oteText": "on-target earnings for commissionable roles"
     },
     {
-      "id": "databricks-enterprise-account-executive-healthcare-8871484002",
+      "id": "databricks-enterprise-account-executive-financial-services-8932854002",
       "company": "Databricks",
-      "role": "Enterprise Account Executive, Healthcare",
+      "role": "Enterprise Account Executive - Financial Services",
       "roleFamily": "AE",
-      "location": "Remote - Missouri; Remote - New York; Remote - Ohio; Remote - Pennsylvania",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8871484002",
-      "lookingFor": "SLSQ427R822 As a Strategic Enterprise Account Executive at Databricks, you are a strategic sales professional experienced in selling into Large Healthcare &; Payer accounts. You know how to sell innovation and change through customer vision expansion and can guide deals forward…",
+      "location": "Remote - New York",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932854002",
+      "lookingFor": "SLSQ128R164 As an Enterprise Account Executive at Databricks, you are a seasoned sales professional with experience selling to Financial Services accounts. You know how to sell innovation and change through customer vision expansion and can guide deals forward to compress decisi…",
       "companyBrief": "Databricks opening listed on their Greenhouse board.",
       "postedAt": "2026-12-04",
       "segment": "Enterprise",
       "workplace": "remoteUS",
       "hiringManager": {
-        "title": "Director of Enterprise Payer Sales",
-        "source": "jd"
+        "source": "roster",
+        "title": "Director, AE"
       },
       "oteText": "on-target earnings for commissionable roles"
     },
@@ -3293,6 +3275,24 @@
       "workplace": "remoteUS",
       "hiringManager": {
         "title": "Director of Enterprise Provider Sales",
+        "source": "jd"
+      },
+      "oteText": "on-target earnings for commissionable roles"
+    },
+    {
+      "id": "databricks-enterprise-account-executive-healthcare-8871484002",
+      "company": "Databricks",
+      "role": "Enterprise Account Executive, Healthcare",
+      "roleFamily": "AE",
+      "location": "Remote - Missouri; Remote - New York; Remote - Ohio; Remote - Pennsylvania",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8871484002",
+      "lookingFor": "SLSQ427R822 As a Strategic Enterprise Account Executive at Databricks, you are a strategic sales professional experienced in selling into Large Healthcare &; Payer accounts. You know how to sell innovation and change through customer vision expansion and can guide deals forward…",
+      "companyBrief": "Databricks opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-04",
+      "segment": "Enterprise",
+      "workplace": "remoteUS",
+      "hiringManager": {
+        "title": "Director of Enterprise Payer Sales",
         "source": "jd"
       },
       "oteText": "on-target earnings for commissionable roles"
@@ -3491,7 +3491,7 @@
       "url": "https://jobs.elastic.co/jobs?gh_jid=8140318&gh_jid=8140318",
       "lookingFor": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precisio…",
       "companyBrief": "Elastic opening listed on their Greenhouse board.",
-      "postedAt": "2026-10-16",
+      "postedAt": "2026-12-05",
       "segment": "Enterprise",
       "workplace": "onsite",
       "hiringManager": {
@@ -3509,7 +3509,7 @@
       "url": "https://jobs.elastic.co/jobs?gh_jid=8180497&gh_jid=8180497",
       "lookingFor": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precisio…",
       "companyBrief": "Elastic opening listed on their Greenhouse board.",
-      "postedAt": "2026-10-16",
+      "postedAt": "2026-12-05",
       "segment": "Enterprise",
       "workplace": "onsite",
       "hiringManager": {
@@ -3527,7 +3527,7 @@
       "url": "https://jobs.elastic.co/jobs?gh_jid=8191731&gh_jid=8191731",
       "lookingFor": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precisio…",
       "companyBrief": "Elastic opening listed on their Greenhouse board.",
-      "postedAt": "2026-10-16",
+      "postedAt": "2026-12-05",
       "segment": "Enterprise",
       "workplace": "onsite",
       "hiringManager": {
@@ -3545,7 +3545,7 @@
       "url": "https://jobs.elastic.co/jobs?gh_jid=8303149&gh_jid=8303149",
       "lookingFor": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precisio…",
       "companyBrief": "Elastic opening listed on their Greenhouse board.",
-      "postedAt": "2026-10-20",
+      "postedAt": "2026-12-05",
       "segment": "Enterprise",
       "workplace": "onsite",
       "hiringManager": {
@@ -3563,7 +3563,7 @@
       "url": "https://jobs.elastic.co/jobs?gh_jid=8204379&gh_jid=8204379",
       "lookingFor": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precisio…",
       "companyBrief": "Elastic opening listed on their Greenhouse board.",
-      "postedAt": "2026-10-20",
+      "postedAt": "2026-12-05",
       "segment": "Enterprise",
       "workplace": "onsite",
       "hiringManager": {
@@ -3581,7 +3581,7 @@
       "url": "https://jobs.elastic.co/jobs?gh_jid=8204380&gh_jid=8204380",
       "lookingFor": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precisio…",
       "companyBrief": "Elastic opening listed on their Greenhouse board.",
-      "postedAt": "2026-10-20",
+      "postedAt": "2026-12-05",
       "segment": "Enterprise",
       "workplace": "onsite",
       "hiringManager": {
@@ -5016,13 +5016,13 @@
       "quotaCarrying": true
     },
     {
-      "id": "mongodb-commercial-growth-account-executive-7172630",
+      "id": "mongodb-commercial-growth-account-executive-7615794",
       "company": "MongoDB",
       "role": "Commercial Growth Account Executive",
       "roleFamily": "AE",
-      "location": "Boston",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=7172630",
-      "lookingFor": "About the role Join us as a Commercial Growth Account Executive! In this role, you'll manage the complete sales process and drive revenue growth in your assigned region of current customers. We're looking for a dedicated and motivated individual with a sales strategy and a go-ge…",
+      "location": "Austin",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7615794",
+      "lookingFor": "Join us as a Commercial Growth Account Executive! In this entry-level role, you'll manage the complete sales process and drive revenue growth in your assigned region. We're looking for a dedicated and motivated individual with a sales strategy and a go-getter attitude. Hard work…",
       "companyBrief": "MongoDB opening listed on their Greenhouse board.",
       "postedAt": "2026-12-03",
       "workplace": "onsite",
@@ -5033,13 +5033,13 @@
       "quotaCarrying": true
     },
     {
-      "id": "mongodb-commercial-growth-account-executive-7615794",
+      "id": "mongodb-commercial-growth-account-executive-7172630",
       "company": "MongoDB",
       "role": "Commercial Growth Account Executive",
       "roleFamily": "AE",
-      "location": "Austin",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=7615794",
-      "lookingFor": "Join us as a Commercial Growth Account Executive! In this entry-level role, you'll manage the complete sales process and drive revenue growth in your assigned region. We're looking for a dedicated and motivated individual with a sales strategy and a go-getter attitude. Hard work…",
+      "location": "Boston",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7172630",
+      "lookingFor": "About the role Join us as a Commercial Growth Account Executive! In this role, you'll manage the complete sales process and drive revenue growth in your assigned region of current customers. We're looking for a dedicated and motivated individual with a sales strategy and a go-ge…",
       "companyBrief": "MongoDB opening listed on their Greenhouse board.",
       "postedAt": "2026-12-03",
       "workplace": "onsite",
@@ -5068,12 +5068,12 @@
       "quotaCarrying": true
     },
     {
-      "id": "mongodb-enterprise-account-executive-growth-7032023",
+      "id": "mongodb-enterprise-account-executive-growth-7027846",
       "company": "MongoDB",
       "role": "Enterprise Account Executive, Growth",
       "roleFamily": "AE",
-      "location": "New York City",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=7032023",
+      "location": "Austin",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7027846",
       "lookingFor": "Get to Know the Sales Team Our sales team’s success is MongoDB’s success. We help customers solve challenges and build their next big thing. And our mission is to bring our developer data platform to new markets and new businesses around the globe. Our sales leadership is commit…",
       "companyBrief": "MongoDB opening listed on their Greenhouse board.",
       "postedAt": "2026-12-03",
@@ -5402,6 +5402,23 @@
       }
     },
     {
+      "id": "onetrust-enterprise-account-executive-8413781",
+      "company": "OneTrust",
+      "role": "Enterprise Account Executive",
+      "roleFamily": "AE",
+      "location": "New York, New York",
+      "url": "https://job-boards.greenhouse.io/onetrust/jobs/8413781",
+      "lookingFor": "Strength in Trust ; OneTrust’s mission is to enable innovation through the responsible use of data and AI. We believe that ensuring data is trusted shouldn’t slow teams down—it should accelerate what’s possible. This led us to develop the first technology platform for responsibl…",
+      "companyBrief": "OneTrust opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-01",
+      "segment": "Enterprise",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      }
+    },
+    {
       "id": "onetrust-enterprise-account-executive-8413882",
       "company": "OneTrust",
       "role": "Enterprise Account Executive",
@@ -5419,12 +5436,12 @@
       }
     },
     {
-      "id": "onetrust-enterprise-account-executive-4925232",
+      "id": "onetrust-enterprise-account-executive-8413864",
       "company": "OneTrust",
       "role": "Enterprise Account Executive",
       "roleFamily": "AE",
-      "location": "San Francisco, California",
-      "url": "https://job-boards.greenhouse.io/onetrust/jobs/4925232",
+      "location": "Chicago, Illinois",
+      "url": "https://job-boards.greenhouse.io/onetrust/jobs/8413864",
       "lookingFor": "Strength in Trust ; OneTrust’s mission is to enable innovation through the responsible use of data and AI. We believe that ensuring data is trusted shouldn’t slow teams down—it should accelerate what’s possible. This led us to develop the first technology platform for responsibl…",
       "companyBrief": "OneTrust opening listed on their Greenhouse board.",
       "postedAt": "2026-12-01",
@@ -5442,23 +5459,6 @@
       "roleFamily": "AE",
       "location": "Atlanta, Georgia",
       "url": "https://job-boards.greenhouse.io/onetrust/jobs/4925212",
-      "lookingFor": "Strength in Trust ; OneTrust’s mission is to enable innovation through the responsible use of data and AI. We believe that ensuring data is trusted shouldn’t slow teams down—it should accelerate what’s possible. This led us to develop the first technology platform for responsibl…",
-      "companyBrief": "OneTrust opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-01",
-      "segment": "Enterprise",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      }
-    },
-    {
-      "id": "onetrust-enterprise-account-executive-8413781",
-      "company": "OneTrust",
-      "role": "Enterprise Account Executive",
-      "roleFamily": "AE",
-      "location": "New York, New York",
-      "url": "https://job-boards.greenhouse.io/onetrust/jobs/8413781",
       "lookingFor": "Strength in Trust ; OneTrust’s mission is to enable innovation through the responsible use of data and AI. We believe that ensuring data is trusted shouldn’t slow teams down—it should accelerate what’s possible. This led us to develop the first technology platform for responsibl…",
       "companyBrief": "OneTrust opening listed on their Greenhouse board.",
       "postedAt": "2026-12-01",
@@ -6110,24 +6110,6 @@
       "oteText": "on-target earnings (OTE) range for full-time employees for this po"
     },
     {
-      "id": "samsara-account-executive-mid-market-northeast-7609147",
-      "company": "Samsara",
-      "role": "Account Executive, Mid Market (Northeast)",
-      "roleFamily": "AE",
-      "location": "Remote - NY; Remote - US",
-      "url": "https://www.samsara.com/company/careers/roles/7609147?gh_jid=7609147",
-      "lookingFor": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, w…",
-      "companyBrief": "Samsara opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-02",
-      "segment": "MM",
-      "workplace": "remoteUS",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "oteText": "on-target earnings (OTE) range for full-time employees for this po"
-    },
-    {
       "id": "samsara-account-executive-mid-market-northeast-8304565",
       "company": "Samsara",
       "role": "Account Executive, Mid Market (Northeast)",
@@ -6139,6 +6121,24 @@
       "postedAt": "2026-12-02",
       "segment": "MM",
       "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "oteText": "on-target earnings (OTE) range for full-time employees for this po"
+    },
+    {
+      "id": "samsara-account-executive-mid-market-northeast-7609147",
+      "company": "Samsara",
+      "role": "Account Executive, Mid Market (Northeast)",
+      "roleFamily": "AE",
+      "location": "Remote - NY; Remote - US",
+      "url": "https://www.samsara.com/company/careers/roles/7609147?gh_jid=7609147",
+      "lookingFor": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, w…",
+      "companyBrief": "Samsara opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-02",
+      "segment": "MM",
+      "workplace": "remoteUS",
       "hiringManager": {
         "source": "roster",
         "title": "Director, AE"
@@ -8335,12 +8335,12 @@
       }
     },
     {
-      "id": "cloudflare-business-development-representative-8288902",
+      "id": "cloudflare-business-development-representative-7540853",
       "company": "Cloudflare",
       "role": "Business Development Representative",
       "roleFamily": "BDR",
       "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8288902?gh_jid=8288902",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/7540853?gh_jid=7540853",
       "lookingFor": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies.…",
       "companyBrief": "Cloudflare opening listed on their Greenhouse board.",
       "postedAt": "2026-12-04",
@@ -8351,12 +8351,12 @@
       }
     },
     {
-      "id": "cloudflare-business-development-representative-7540853",
+      "id": "cloudflare-business-development-representative-8288902",
       "company": "Cloudflare",
       "role": "Business Development Representative",
       "roleFamily": "BDR",
       "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/7540853?gh_jid=7540853",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8288902?gh_jid=8288902",
       "lookingFor": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies.…",
       "companyBrief": "Cloudflare opening listed on their Greenhouse board.",
       "postedAt": "2026-12-04",
@@ -8684,7 +8684,7 @@
       "url": "https://careers.airbnb.com/positions/8349065?gh_jid=8349065",
       "lookingFor": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences tha…",
       "companyBrief": "Airbnb opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-03",
+      "postedAt": "2026-12-05",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
@@ -10575,6 +10575,7 @@
     "braze|account executive emerging enterprise financial services",
     "braze|business development representative",
     "braze|enterprise business development representative",
+    "brex|account executive small business",
     "brex|outbound sales development representative pipeline",
     "brex|people business partner gtm customer experience implementation sales development",
     "brex|people business partner gtm post sales sales development",
