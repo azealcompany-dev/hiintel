@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:26:26+00:00",
+  "updatedAt": "2026-12-19T23:41:55+00:00",
   "openings": [
     {
       "id": "attentive-sales-development-representative-4121033009",
@@ -121,22 +121,6 @@
       "oteText": "on-target earnings for commissionable roles"
     },
     {
-      "id": "datadog-sales-development-representative-latam-portuguese-speaking-8139396",
-      "company": "Datadog",
-      "role": "Sales Development Representative (LATAM - Portuguese Speaking)",
-      "roleFamily": "SDR",
-      "location": "Boston, Massachusetts, USA",
-      "url": "https://careers.datadoghq.com/detail/8139396/?gh_jid=8139396",
-      "lookingFor": "As a Sales Development Representative (SDR), you will prospect, qualify, and generate customer leads to assist in Datadog’s overall business growth segment. By partnering with internal stakeholders, you will help IT and Technology innovators across markets recognize Datadog’s im…",
-      "companyBrief": "Datadog opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-17",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Manager, SDR"
-      }
-    },
-    {
       "id": "datadog-sales-development-representative-latam-portuguese-speaking-6685931",
       "company": "Datadog",
       "role": "Sales Development Representative (LATAM - Portuguese Speaking)",
@@ -146,6 +130,22 @@
       "lookingFor": "As a Sales Development Representative (SDR), you will prospect, qualify, and generate customer leads to assist in Datadog’s overall business growth segment. By partnering with internal stakeholders, you will help IT and Technology innovators across markets recognize Datadog’s im…",
       "companyBrief": "Datadog opening listed on their Greenhouse board.",
       "postedAt": "2026-12-18",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Manager, SDR"
+      }
+    },
+    {
+      "id": "datadog-sales-development-representative-latam-portuguese-speaking-8139396",
+      "company": "Datadog",
+      "role": "Sales Development Representative (LATAM - Portuguese Speaking)",
+      "roleFamily": "SDR",
+      "location": "Boston, Massachusetts, USA",
+      "url": "https://careers.datadoghq.com/detail/8139396/?gh_jid=8139396",
+      "lookingFor": "As a Sales Development Representative (SDR), you will prospect, qualify, and generate customer leads to assist in Datadog’s overall business growth segment. By partnering with internal stakeholders, you will help IT and Technology innovators across markets recognize Datadog’s im…",
+      "companyBrief": "Datadog opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-17",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
@@ -635,6 +635,23 @@
       }
     },
     {
+      "id": "navan-manager-sales-development-7114289",
+      "company": "Navan",
+      "role": "Manager, Sales Development",
+      "roleFamily": "SDR",
+      "location": "Austin, TX",
+      "url": "https://navan.com/careers/openings?gh_jid=7114289",
+      "lookingFor": "At Navan, Sales Development is more than pipeline generation—it's a strategic talent engine fueling the growth of our sales organization. As Manager of Sales Development, you will significantly shape our ability to scale by attracting, developing, and empowering exceptional tale…",
+      "companyBrief": "Navan opening listed on their Greenhouse board.",
+      "postedAt": "2026-11-21",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Manager, SDR"
+      },
+      "quotaCarrying": true
+    },
+    {
       "id": "navan-manager-sales-development-7114288",
       "company": "Navan",
       "role": "Manager, Sales Development",
@@ -651,23 +668,6 @@
       },
       "quotaCarrying": true,
       "oteText": "OTE), the pay range includes both base salary and t"
-    },
-    {
-      "id": "navan-manager-sales-development-7114289",
-      "company": "Navan",
-      "role": "Manager, Sales Development",
-      "roleFamily": "SDR",
-      "location": "Austin, TX",
-      "url": "https://navan.com/careers/openings?gh_jid=7114289",
-      "lookingFor": "At Navan, Sales Development is more than pipeline generation—it's a strategic talent engine fueling the growth of our sales organization. As Manager of Sales Development, you will significantly shape our ability to scale by attracting, developing, and empowering exceptional tale…",
-      "companyBrief": "Navan opening listed on their Greenhouse board.",
-      "postedAt": "2026-11-21",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Manager, SDR"
-      },
-      "quotaCarrying": true
     },
     {
       "id": "navan-manager-sales-development-7114287",
@@ -688,23 +688,6 @@
       "oteText": "OTE), the pay range includes both base salary and t"
     },
     {
-      "id": "navan-sales-development-representative-8095147",
-      "company": "Navan",
-      "role": "Sales Development Representative",
-      "roleFamily": "SDR",
-      "location": "Los Angeles, CA",
-      "url": "https://navan.com/careers/openings?gh_jid=8095147",
-      "lookingFor": "The sales development organization plays a critical role in Navan's growth. As a company that values innovation, Navan relies on the sales development team to identify and qualify potential customers, generate leads, and set up meetings for our ambitious sales team. The sales de…",
-      "companyBrief": "Navan opening listed on their Greenhouse board.",
-      "postedAt": "2026-11-18",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Manager, SDR"
-      },
-      "oteText": "OTE), the pay range includes both base salary and t"
-    },
-    {
       "id": "navan-sales-development-representative-6790470",
       "company": "Navan",
       "role": "Sales Development Representative",
@@ -714,6 +697,23 @@
       "lookingFor": "Are you ready to kickstart your career in the fast-paced world of tech sales? Join Navan's Sales Development team and become a crucial player in our explosive growth story! As a Sales Development Representative (SDR) at Navan, you'll be at the forefront of innovation, connecting…",
       "companyBrief": "Navan opening listed on their Greenhouse board.",
       "postedAt": "2026-11-25",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Manager, SDR"
+      },
+      "oteText": "OTE), the pay range includes both base salary and t"
+    },
+    {
+      "id": "navan-sales-development-representative-8095147",
+      "company": "Navan",
+      "role": "Sales Development Representative",
+      "roleFamily": "SDR",
+      "location": "Los Angeles, CA",
+      "url": "https://navan.com/careers/openings?gh_jid=8095147",
+      "lookingFor": "The sales development organization plays a critical role in Navan's growth. As a company that values innovation, Navan relies on the sales development team to identify and qualify potential customers, generate leads, and set up meetings for our ambitious sales team. The sales de…",
+      "companyBrief": "Navan opening listed on their Greenhouse board.",
+      "postedAt": "2026-11-18",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
@@ -755,12 +755,12 @@
       }
     },
     {
-      "id": "netskope-sales-development-representative-7306978",
+      "id": "netskope-sales-development-representative-7875207",
       "company": "Netskope",
       "role": "Sales Development Representative",
       "roleFamily": "SDR",
-      "location": "Saint Louis, Missouri, United States",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=7306978",
+      "location": "Santa Clara, California, United States",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=7875207",
       "lookingFor": "Join the Future of Security at Netskope Netskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust…",
       "companyBrief": "Netskope opening listed on their Greenhouse board.",
       "postedAt": "2026-12-15",
@@ -772,12 +772,12 @@
       "oteText": "On Target Earnings (OTE) range for the role, which is the sum of b"
     },
     {
-      "id": "netskope-sales-development-representative-7875207",
+      "id": "netskope-sales-development-representative-7306978",
       "company": "Netskope",
       "role": "Sales Development Representative",
       "roleFamily": "SDR",
-      "location": "Santa Clara, California, United States",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=7875207",
+      "location": "Saint Louis, Missouri, United States",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=7306978",
       "lookingFor": "Join the Future of Security at Netskope Netskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust…",
       "companyBrief": "Netskope opening listed on their Greenhouse board.",
       "postedAt": "2026-12-15",
@@ -1268,12 +1268,12 @@
       }
     },
     {
-      "id": "adyen-enterprise-business-development-representative-7540718",
+      "id": "adyen-enterprise-business-development-representative-7540715",
       "company": "Adyen",
       "role": "Enterprise Business Development Representative",
       "roleFamily": "BDR",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/7540718",
+      "location": "New York",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/7540715",
       "lookingFor": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an…",
       "companyBrief": "Adyen opening listed on their Greenhouse board.",
       "postedAt": "2026-12-17",
@@ -1285,12 +1285,12 @@
       }
     },
     {
-      "id": "adyen-enterprise-business-development-representative-7540715",
+      "id": "adyen-enterprise-business-development-representative-7540718",
       "company": "Adyen",
       "role": "Enterprise Business Development Representative",
       "roleFamily": "BDR",
-      "location": "New York",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/7540715",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/7540718",
       "lookingFor": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an…",
       "companyBrief": "Adyen opening listed on their Greenhouse board.",
       "postedAt": "2026-12-17",
@@ -1453,22 +1453,6 @@
       "oteText": "on-target earnings for commissionable roles"
     },
     {
-      "id": "dataiku-business-development-representative-6266597004",
-      "company": "Dataiku",
-      "role": "Business Development Representative",
-      "roleFamily": "BDR",
-      "location": "United States, New York",
-      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6266597004",
-      "lookingFor": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises requir…",
-      "companyBrief": "Dataiku opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-07",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Manager, BDR"
-      }
-    },
-    {
       "id": "dataiku-business-development-representative-6266602004",
       "company": "Dataiku",
       "role": "Business Development Representative",
@@ -1478,6 +1462,22 @@
       "lookingFor": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises requir…",
       "companyBrief": "Dataiku opening listed on their Greenhouse board.",
       "postedAt": "2026-11-23",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Manager, BDR"
+      }
+    },
+    {
+      "id": "dataiku-business-development-representative-6266597004",
+      "company": "Dataiku",
+      "role": "Business Development Representative",
+      "roleFamily": "BDR",
+      "location": "United States, New York",
+      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6266597004",
+      "lookingFor": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises requir…",
+      "companyBrief": "Dataiku opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-07",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
@@ -1552,23 +1552,6 @@
       "oteText": "OTE (On Target Earning)</div><div class=\"pay-range\""
     },
     {
-      "id": "intercom-business-development-representative-7807496",
-      "company": "Intercom",
-      "role": "Business Development Representative",
-      "roleFamily": "BDR",
-      "location": "Chicago, Illinois",
-      "url": "https://job-boards.greenhouse.io/intercom/jobs/7807496",
-      "lookingFor": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer jour…",
-      "companyBrief": "Intercom opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-14",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Manager, BDR"
-      },
-      "oteText": "OTE) is $83,400 - $99,653"
-    },
-    {
       "id": "intercom-business-development-representative-8038696",
       "company": "Intercom",
       "role": "Business Development Representative",
@@ -1584,6 +1567,23 @@
         "title": "Manager, BDR"
       },
       "oteText": "OTE) is $87,287 - $110,725"
+    },
+    {
+      "id": "intercom-business-development-representative-7807496",
+      "company": "Intercom",
+      "role": "Business Development Representative",
+      "roleFamily": "BDR",
+      "location": "Chicago, Illinois",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/7807496",
+      "lookingFor": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer jour…",
+      "companyBrief": "Intercom opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-14",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Manager, BDR"
+      },
+      "oteText": "OTE) is $83,400 - $99,653"
     },
     {
       "id": "jfrog-business-development-representative-8451275",
@@ -1848,12 +1848,12 @@
       }
     },
     {
-      "id": "6sense-enterprise-account-executive-8444308",
+      "id": "6sense-enterprise-account-executive-8444316",
       "company": "6sense",
       "role": "Enterprise Account Executive",
       "roleFamily": "AE",
-      "location": "Austin, Texas, United States",
-      "url": "https://boards.greenhouse.io/6sense/jobs/8444308?gh_jid=8444308",
+      "location": "New York City, NY, United States",
+      "url": "https://boards.greenhouse.io/6sense/jobs/8444316?gh_jid=8444316",
       "lookingFor": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. ; We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by o…",
       "companyBrief": "6sense opening listed on their Greenhouse board.",
       "postedAt": "2026-12-16",
@@ -1866,12 +1866,12 @@
       "quotaCarrying": true
     },
     {
-      "id": "6sense-enterprise-account-executive-8444316",
+      "id": "6sense-enterprise-account-executive-8444308",
       "company": "6sense",
       "role": "Enterprise Account Executive",
       "roleFamily": "AE",
-      "location": "New York City, NY, United States",
-      "url": "https://boards.greenhouse.io/6sense/jobs/8444316?gh_jid=8444316",
+      "location": "Austin, Texas, United States",
+      "url": "https://boards.greenhouse.io/6sense/jobs/8444308?gh_jid=8444308",
       "lookingFor": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. ; We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by o…",
       "companyBrief": "6sense opening listed on their Greenhouse board.",
       "postedAt": "2026-12-16",
@@ -1920,12 +1920,12 @@
       "quotaCarrying": true
     },
     {
-      "id": "adyen-senior-account-executive-services-industries-8408480",
+      "id": "adyen-senior-account-executive-services-industries-8192010",
       "company": "Adyen",
       "role": "Senior Account Executive, Services & Industries",
       "roleFamily": "AE",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8408480",
+      "location": "New York",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8192010",
       "lookingFor": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an…",
       "companyBrief": "Adyen opening listed on their Greenhouse board.",
       "postedAt": "2026-12-17",
@@ -1937,12 +1937,12 @@
       "oteText": "OTE: $440,000–$500,000 (base salary + target commis"
     },
     {
-      "id": "adyen-senior-account-executive-services-industries-8192010",
+      "id": "adyen-senior-account-executive-services-industries-8408480",
       "company": "Adyen",
       "role": "Senior Account Executive, Services & Industries",
       "roleFamily": "AE",
-      "location": "New York",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8192010",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8408480",
       "lookingFor": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an…",
       "companyBrief": "Adyen opening listed on their Greenhouse board.",
       "postedAt": "2026-12-17",
@@ -2465,12 +2465,12 @@
       }
     },
     {
-      "id": "block-enterprise-account-executive-commerce-5424134008",
+      "id": "block-enterprise-account-executive-commerce-5424126008",
       "company": "Block",
       "role": "Enterprise Account Executive, Commerce",
       "roleFamily": "AE",
-      "location": "New York, NY, United States of America",
-      "url": "http://block.xyz/careers/jobs/5424134008?gh_jid=5424134008",
+      "location": "Chicago, IL, United States of America",
+      "url": "http://block.xyz/careers/jobs/5424126008?gh_jid=5424126008",
       "lookingFor": "It all started with an idea at Block in 2013. Initially built to take the pain out of peer-to-peer payments, Cash App has gone from a simple product with a single purpose to a dynamic ecosystem, developing unique financial products, including Afterpay/Clearpay, to provide a bett…",
       "companyBrief": "Block opening listed on their Greenhouse board.",
       "postedAt": "2026-12-15",
@@ -2499,12 +2499,12 @@
       }
     },
     {
-      "id": "block-enterprise-account-executive-commerce-5424126008",
+      "id": "block-enterprise-account-executive-commerce-5424134008",
       "company": "Block",
       "role": "Enterprise Account Executive, Commerce",
       "roleFamily": "AE",
-      "location": "Chicago, IL, United States of America",
-      "url": "http://block.xyz/careers/jobs/5424126008?gh_jid=5424126008",
+      "location": "New York, NY, United States of America",
+      "url": "http://block.xyz/careers/jobs/5424134008?gh_jid=5424134008",
       "lookingFor": "It all started with an idea at Block in 2013. Initially built to take the pain out of peer-to-peer payments, Cash App has gone from a simple product with a single purpose to a dynamic ecosystem, developing unique financial products, including Afterpay/Clearpay, to provide a bett…",
       "companyBrief": "Block opening listed on their Greenhouse board.",
       "postedAt": "2026-12-15",
@@ -2603,12 +2603,12 @@
       "oteText": "OTE if commissionable role) is dependent upon facto"
     },
     {
-      "id": "box-commercial-account-executive-8352895",
+      "id": "box-commercial-account-executive-8281985",
       "company": "Box",
       "role": "Commercial Account Executive",
       "roleFamily": "AE",
-      "location": "San Francisco, CA, United States",
-      "url": "https://job-boards.greenhouse.io/boxinc/jobs/8352895",
+      "location": "New York, NY, United States",
+      "url": "https://job-boards.greenhouse.io/boxinc/jobs/8281985",
       "lookingFor": "WHAT IS BOX? Box (NYSE:BOX) is the leader in Intelligent Content Management. Our platform enables organizations to fuel collaboration, manage the entire content lifecycle, secure critical content, and transform business workflows with enterprise AI. We help companies thrive in t…",
       "companyBrief": "Box opening listed on their Greenhouse board.",
       "postedAt": "2026-12-04",
@@ -2655,12 +2655,12 @@
       }
     },
     {
-      "id": "braze-account-executive-enterprise-8079491",
+      "id": "braze-account-executive-enterprise-8079476",
       "company": "Braze",
       "role": "Account Executive, Enterprise",
       "roleFamily": "AE",
-      "location": "Austin",
-      "url": "https://job-boards.greenhouse.io/braze/jobs/8079491",
+      "location": "Chicago",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8079476",
       "lookingFor": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew. We seek to ignite that passion by setting high standards, championing teamwork, and creating work-life harmony as we collectively navigate rapid growth on a glo…",
       "companyBrief": "Braze opening listed on their Greenhouse board.",
       "postedAt": "2026-11-20",
@@ -2670,7 +2670,7 @@
         "source": "roster",
         "title": "Director, AE"
       },
-      "oteText": "On Target Earnings (OTE) between $292,000 and $343,000/year (inclu"
+      "oteText": "On Target Earnings (OTE) between $302,000 and $343,000/year (inclu"
     },
     {
       "id": "braze-account-executive-enterprise-8072802",
@@ -2691,6 +2691,24 @@
       "oteText": "On Target Earnings (OTE) between $312,000 and $362,000/year (inclu"
     },
     {
+      "id": "braze-account-executive-enterprise-8079491",
+      "company": "Braze",
+      "role": "Account Executive, Enterprise",
+      "roleFamily": "AE",
+      "location": "Austin",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8079491",
+      "lookingFor": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew. We seek to ignite that passion by setting high standards, championing teamwork, and creating work-life harmony as we collectively navigate rapid growth on a glo…",
+      "companyBrief": "Braze opening listed on their Greenhouse board.",
+      "postedAt": "2026-11-20",
+      "segment": "Enterprise",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "oteText": "On Target Earnings (OTE) between $292,000 and $343,000/year (inclu"
+    },
+    {
       "id": "braze-account-executive-enterprise-8079453",
       "company": "Braze",
       "role": "Account Executive, Enterprise",
@@ -2707,24 +2725,6 @@
         "title": "Director, AE"
       },
       "oteText": "On Target Earnings (OTE) between $312,000 and $362,000/year (inclu"
-    },
-    {
-      "id": "braze-account-executive-enterprise-8079476",
-      "company": "Braze",
-      "role": "Account Executive, Enterprise",
-      "roleFamily": "AE",
-      "location": "Chicago",
-      "url": "https://job-boards.greenhouse.io/braze/jobs/8079476",
-      "lookingFor": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew. We seek to ignite that passion by setting high standards, championing teamwork, and creating work-life harmony as we collectively navigate rapid growth on a glo…",
-      "companyBrief": "Braze opening listed on their Greenhouse board.",
-      "postedAt": "2026-11-20",
-      "segment": "Enterprise",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "oteText": "On Target Earnings (OTE) between $302,000 and $343,000/year (inclu"
     },
     {
       "id": "braze-account-executive-retail-scale-8097434",
@@ -2744,12 +2744,12 @@
       "oteText": "On Target Earnings (OTE) between $144,000 and $208,000/year (inclu"
     },
     {
-      "id": "braze-account-executive-retail-scale-8097449",
+      "id": "braze-account-executive-retail-scale-8075042",
       "company": "Braze",
       "role": "Account Executive, Retail Scale",
       "roleFamily": "AE",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/braze/jobs/8097449",
+      "location": "Chicago",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8075042",
       "lookingFor": "At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew. We seek to ignite that passion by setting high standards, championing teamwork, and creating work-life harmony as we collectively navigate rapid growth on a glo…",
       "companyBrief": "Braze opening listed on their Greenhouse board.",
       "postedAt": "2026-12-04",
@@ -2758,7 +2758,7 @@
         "source": "roster",
         "title": "Director, AE"
       },
-      "oteText": "On Target Earnings (OTE) between $158,000 and $232,000/year (inclu"
+      "oteText": "On Target Earnings (OTE) between $152,000 and $221,000/year (inclu"
     },
     {
       "id": "braze-account-executive-retail-scale-8097447",
@@ -2832,12 +2832,12 @@
       "oteText": "OTE budgeted for this role is $208,000 - $230,000"
     },
     {
-      "id": "brex-commercial-account-executive-8918259002",
+      "id": "brex-commercial-account-executive-8918262002",
       "company": "Brex",
       "role": "Commercial Account Executive",
       "roleFamily": "AE",
-      "location": "San Francisco, California, United States",
-      "url": "https://www.brex.com/careers/8918259002?gh_jid=8918259002",
+      "location": "Seattle, Washington, United States",
+      "url": "https://www.brex.com/careers/8918262002?gh_jid=8918262002",
       "lookingFor": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and financ…",
       "companyBrief": "Brex opening listed on their Greenhouse board.",
       "postedAt": "2026-12-01",
@@ -3159,7 +3159,7 @@
       "url": "https://coreweave.com/careers/job?4715458006&board=coreweave&gh_jid=4715458006",
       "lookingFor": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines…",
       "companyBrief": "CoreWeave opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-17",
+      "postedAt": "2026-12-19",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
@@ -3175,7 +3175,7 @@
       "url": "https://coreweave.com/careers/job?4689600006&board=coreweave&gh_jid=4689600006",
       "lookingFor": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines…",
       "companyBrief": "CoreWeave opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-17",
+      "postedAt": "2026-12-19",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
@@ -3191,7 +3191,7 @@
       "url": "https://coreweave.com/careers/job?4689604006&board=coreweave&gh_jid=4689604006",
       "lookingFor": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines…",
       "companyBrief": "CoreWeave opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-17",
+      "postedAt": "2026-12-19",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
@@ -3207,7 +3207,7 @@
       "url": "https://coreweave.com/careers/job?4689602006&board=coreweave&gh_jid=4689602006",
       "lookingFor": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines…",
       "companyBrief": "CoreWeave opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-17",
+      "postedAt": "2026-12-19",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
@@ -3320,23 +3320,6 @@
       }
     },
     {
-      "id": "dataiku-enterprise-account-executive-6292106004",
-      "company": "Dataiku",
-      "role": "Enterprise Account Executive",
-      "roleFamily": "AE",
-      "location": "United States, San Francisco",
-      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6292106004",
-      "lookingFor": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises requir…",
-      "companyBrief": "Dataiku opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-16",
-      "segment": "Enterprise",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      }
-    },
-    {
       "id": "dataiku-enterprise-account-executive-6288501004",
       "company": "Dataiku",
       "role": "Enterprise Account Executive",
@@ -3354,12 +3337,12 @@
       }
     },
     {
-      "id": "dataiku-strategic-account-executive-6292103004",
+      "id": "dataiku-enterprise-account-executive-6292106004",
       "company": "Dataiku",
-      "role": "Strategic Account Executive",
+      "role": "Enterprise Account Executive",
       "roleFamily": "AE",
-      "location": "United States, Chicago; United States, Denver",
-      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6292103004",
+      "location": "United States, San Francisco",
+      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6292106004",
       "lookingFor": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises requir…",
       "companyBrief": "Dataiku opening listed on their Greenhouse board.",
       "postedAt": "2026-12-16",
@@ -3394,6 +3377,23 @@
       "roleFamily": "AE",
       "location": "United States, Chicago; United States, Denver",
       "url": "https://job-boards.greenhouse.io/dataiku/jobs/6288507004",
+      "lookingFor": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises requir…",
+      "companyBrief": "Dataiku opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-16",
+      "segment": "Enterprise",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      }
+    },
+    {
+      "id": "dataiku-strategic-account-executive-6292103004",
+      "company": "Dataiku",
+      "role": "Strategic Account Executive",
+      "roleFamily": "AE",
+      "location": "United States, Chicago; United States, Denver",
+      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6292103004",
       "lookingFor": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises requir…",
       "companyBrief": "Dataiku opening listed on their Greenhouse board.",
       "postedAt": "2026-12-16",
@@ -3573,6 +3573,24 @@
       "quotaCarrying": true
     },
     {
+      "id": "elastic-emerging-enterprise-account-executive-west-8180497",
+      "company": "Elastic",
+      "role": "Emerging Enterprise Account Executive, West",
+      "roleFamily": "AE",
+      "location": "Colorado, United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8180497&gh_jid=8180497",
+      "lookingFor": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precisio…",
+      "companyBrief": "Elastic opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-08",
+      "segment": "Enterprise",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "oteText": "On-Target Earnings (OTE)"
+    },
+    {
       "id": "elastic-emerging-enterprise-account-executive-west-8140318",
       "company": "Elastic",
       "role": "Emerging Enterprise Account Executive, West",
@@ -3597,24 +3615,6 @@
       "roleFamily": "AE",
       "location": "California, United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8191731&gh_jid=8191731",
-      "lookingFor": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precisio…",
-      "companyBrief": "Elastic opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-08",
-      "segment": "Enterprise",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "oteText": "On-Target Earnings (OTE)"
-    },
-    {
-      "id": "elastic-emerging-enterprise-account-executive-west-8180497",
-      "company": "Elastic",
-      "role": "Emerging Enterprise Account Executive, West",
-      "roleFamily": "AE",
-      "location": "Colorado, United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8180497&gh_jid=8180497",
       "lookingFor": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precisio…",
       "companyBrief": "Elastic opening listed on their Greenhouse board.",
       "postedAt": "2026-12-08",
@@ -4232,12 +4232,12 @@
       "oteText": "OTE for this position is $160,000 - $210,000 USD"
     },
     {
-      "id": "gong-mid-market-account-executive-4627237006",
+      "id": "gong-mid-market-account-executive-4627241006",
       "company": "Gong",
       "role": "Mid-Market Account Executive",
       "roleFamily": "AE",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/gongio/jobs/4627237006",
+      "location": "Austin",
+      "url": "https://job-boards.greenhouse.io/gongio/jobs/4627241006",
       "lookingFor": "Gong is the Revenue AI company, helping revenue teams win more with less work. Powered by the world’s largest revenue graph, Gong learns from every customer interaction and connects it to what happened next. Its purpose-built agents work side by side with people: agents handle t…",
       "companyBrief": "Gong opening listed on their Greenhouse board.",
       "postedAt": "2026-10-20",
@@ -4302,23 +4302,6 @@
       }
     },
     {
-      "id": "grafana-labs-senior-commercial-account-executive-acquisition-ca-remote-6265775004",
-      "company": "Grafana Labs",
-      "role": "Senior Commercial Account Executive, Acquisition | CA | Remote",
-      "roleFamily": "AE",
-      "location": "United States (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6265775004",
-      "lookingFor": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interop…",
-      "companyBrief": "Grafana Labs opening listed on their Greenhouse board.",
-      "postedAt": "2026-11-19",
-      "workplace": "remoteUS",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "oteText": "OTE (On-Target Earnings) compensation range for thi"
-    },
-    {
       "id": "grafana-labs-senior-commercial-account-executive-acquisition-ca-remote-6265747004",
       "company": "Grafana Labs",
       "role": "Senior Commercial Account Executive, Acquisition | CA | Remote",
@@ -4328,6 +4311,23 @@
       "lookingFor": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interop…",
       "companyBrief": "Grafana Labs opening listed on their Greenhouse board.",
       "postedAt": "2026-12-15",
+      "workplace": "remoteUS",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "oteText": "OTE (On-Target Earnings) compensation range for thi"
+    },
+    {
+      "id": "grafana-labs-senior-commercial-account-executive-acquisition-ca-remote-6265775004",
+      "company": "Grafana Labs",
+      "role": "Senior Commercial Account Executive, Acquisition | CA | Remote",
+      "roleFamily": "AE",
+      "location": "United States (Remote)",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6265775004",
+      "lookingFor": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interop…",
+      "companyBrief": "Grafana Labs opening listed on their Greenhouse board.",
+      "postedAt": "2026-11-19",
       "workplace": "remoteUS",
       "hiringManager": {
         "source": "roster",
@@ -4801,6 +4801,82 @@
       "travelText": "up to 10% travel"
     },
     {
+      "id": "klaviyo-account-executive-large-enterprise-8013143003",
+      "company": "Klaviyo",
+      "role": "Account Executive, Large Enterprise",
+      "roleFamily": "AE",
+      "location": "Miami, FL",
+      "url": "https://www.klaviyo.com/careers/jobs/8013143003?gh_jid=8013143003",
+      "lookingFor": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the tradit…",
+      "companyBrief": "Klaviyo opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-01",
+      "segment": "Enterprise",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "oteText": "OTE) for sales and customer success roles, equity",
+      "travelText": "up to 10% travel"
+    },
+    {
+      "id": "klaviyo-account-executive-large-enterprise-8013140003",
+      "company": "Klaviyo",
+      "role": "Account Executive, Large Enterprise",
+      "roleFamily": "AE",
+      "location": "San Diego, CA",
+      "url": "https://www.klaviyo.com/careers/jobs/8013140003?gh_jid=8013140003",
+      "lookingFor": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the tradit…",
+      "companyBrief": "Klaviyo opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-01",
+      "segment": "Enterprise",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "oteText": "OTE) for sales and customer success roles, equity",
+      "travelText": "up to 10% travel"
+    },
+    {
+      "id": "klaviyo-account-executive-large-enterprise-8013032003",
+      "company": "Klaviyo",
+      "role": "Account Executive, Large Enterprise",
+      "roleFamily": "AE",
+      "location": "New York, NY",
+      "url": "https://www.klaviyo.com/careers/jobs/8013032003?gh_jid=8013032003",
+      "lookingFor": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the tradit…",
+      "companyBrief": "Klaviyo opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-01",
+      "segment": "Enterprise",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "oteText": "OTE) for sales and customer success roles, equity",
+      "travelText": "up to 10% travel"
+    },
+    {
+      "id": "klaviyo-account-executive-large-enterprise-8013137003",
+      "company": "Klaviyo",
+      "role": "Account Executive, Large Enterprise",
+      "roleFamily": "AE",
+      "location": "Los Angeles, CA",
+      "url": "https://www.klaviyo.com/careers/jobs/8013137003?gh_jid=8013137003",
+      "lookingFor": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the tradit…",
+      "companyBrief": "Klaviyo opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-01",
+      "segment": "Enterprise",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "oteText": "OTE) for sales and customer success roles, equity",
+      "travelText": "up to 10% travel"
+    },
+    {
       "id": "klaviyo-account-executive-large-enterprise-8013119003",
       "company": "Klaviyo",
       "role": "Account Executive, Large Enterprise",
@@ -4845,82 +4921,6 @@
       "roleFamily": "AE",
       "location": "Boston, MA",
       "url": "https://www.klaviyo.com/careers/jobs/8004340003?gh_jid=8004340003",
-      "lookingFor": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the tradit…",
-      "companyBrief": "Klaviyo opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-01",
-      "segment": "Enterprise",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "oteText": "OTE) for sales and customer success roles, equity",
-      "travelText": "up to 10% travel"
-    },
-    {
-      "id": "klaviyo-account-executive-large-enterprise-8013032003",
-      "company": "Klaviyo",
-      "role": "Account Executive, Large Enterprise",
-      "roleFamily": "AE",
-      "location": "New York, NY",
-      "url": "https://www.klaviyo.com/careers/jobs/8013032003?gh_jid=8013032003",
-      "lookingFor": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the tradit…",
-      "companyBrief": "Klaviyo opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-01",
-      "segment": "Enterprise",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "oteText": "OTE) for sales and customer success roles, equity",
-      "travelText": "up to 10% travel"
-    },
-    {
-      "id": "klaviyo-account-executive-large-enterprise-8013132003",
-      "company": "Klaviyo",
-      "role": "Account Executive, Large Enterprise",
-      "roleFamily": "AE",
-      "location": "Salt Lake City, UT",
-      "url": "https://www.klaviyo.com/careers/jobs/8013132003?gh_jid=8013132003",
-      "lookingFor": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the tradit…",
-      "companyBrief": "Klaviyo opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-01",
-      "segment": "Enterprise",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "oteText": "OTE) for sales and customer success roles, equity",
-      "travelText": "up to 10% travel"
-    },
-    {
-      "id": "klaviyo-account-executive-large-enterprise-8013137003",
-      "company": "Klaviyo",
-      "role": "Account Executive, Large Enterprise",
-      "roleFamily": "AE",
-      "location": "Los Angeles, CA",
-      "url": "https://www.klaviyo.com/careers/jobs/8013137003?gh_jid=8013137003",
-      "lookingFor": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the tradit…",
-      "companyBrief": "Klaviyo opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-01",
-      "segment": "Enterprise",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "oteText": "OTE) for sales and customer success roles, equity",
-      "travelText": "up to 10% travel"
-    },
-    {
-      "id": "klaviyo-account-executive-large-enterprise-8013140003",
-      "company": "Klaviyo",
-      "role": "Account Executive, Large Enterprise",
-      "roleFamily": "AE",
-      "location": "San Diego, CA",
-      "url": "https://www.klaviyo.com/careers/jobs/8013140003?gh_jid=8013140003",
       "lookingFor": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the tradit…",
       "companyBrief": "Klaviyo opening listed on their Greenhouse board.",
       "postedAt": "2026-12-01",
@@ -5287,24 +5287,6 @@
       "quotaCarrying": true
     },
     {
-      "id": "mongodb-enterprise-account-executive-growth-7027834",
-      "company": "MongoDB",
-      "role": "Enterprise Account Executive, Growth",
-      "roleFamily": "AE",
-      "location": "Boston",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=7027834",
-      "lookingFor": "MongoDB’s mission is to empower innovators to create, transform, and disrupt industries by unleashing the power of software and data. We enable organizations of all sizes to easily build, scale, and run modern applications by helping them modernize legacy workloads, embrace inno…",
-      "companyBrief": "MongoDB opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-08",
-      "segment": "Enterprise",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "quotaCarrying": true
-    },
-    {
       "id": "mongodb-enterprise-account-executive-growth-7362626",
       "company": "MongoDB",
       "role": "Enterprise Account Executive, Growth",
@@ -5323,22 +5305,22 @@
       "quotaCarrying": true
     },
     {
-      "id": "motive-mid-market-account-executive-8606982002",
-      "company": "Motive",
-      "role": "Mid-Market Account Executive",
+      "id": "mongodb-enterprise-account-executive-growth-7191603",
+      "company": "MongoDB",
+      "role": "Enterprise Account Executive, Growth",
       "roleFamily": "AE",
-      "location": "Hybrid - Austin, Texas",
-      "url": "https://job-boards.greenhouse.io/gomotive/jobs/8606982002",
-      "lookingFor": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a…",
-      "companyBrief": "Motive opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-16",
-      "segment": "MM",
-      "workplace": "hybrid",
+      "location": "Chicago",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7191603",
+      "lookingFor": "About the role We’re looking for a hardworking, driven individual with superb energy, passion and initiative for new business acquisition. The Enterprise Account Executive role focuses exclusively on formulating and executing a sales strategy within an assigned territory, result…",
+      "companyBrief": "MongoDB opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-08",
+      "segment": "Enterprise",
+      "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
         "title": "Director, AE"
       },
-      "oteText": "on-target earnings (base pay + commissions) are:</p></div><div cla"
+      "quotaCarrying": true
     },
     {
       "id": "motive-mid-market-account-executive-8608835002",
@@ -5357,6 +5339,24 @@
         "title": "Director, AE"
       },
       "oteText": "$142,000 - $197,000 OTE"
+    },
+    {
+      "id": "motive-mid-market-account-executive-8606982002",
+      "company": "Motive",
+      "role": "Mid-Market Account Executive",
+      "roleFamily": "AE",
+      "location": "Hybrid - Austin, Texas",
+      "url": "https://job-boards.greenhouse.io/gomotive/jobs/8606982002",
+      "lookingFor": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a…",
+      "companyBrief": "Motive opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-16",
+      "segment": "MM",
+      "workplace": "hybrid",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "oteText": "on-target earnings (base pay + commissions) are:</p></div><div cla"
     },
     {
       "id": "motive-mid-market-account-executive-networks-8912734002",
@@ -6023,6 +6023,42 @@
       }
     },
     {
+      "id": "qualtrics-account-executive-higher-education-mid-market-8157868",
+      "company": "Qualtrics",
+      "role": "Account Executive - Higher Education Mid-Market",
+      "roleFamily": "AE",
+      "location": "Dallas, Texas, United States",
+      "url": "https://www.qualtrics.com/careers/us/en/job/8157868?gh_jid=8157868",
+      "lookingFor": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving…",
+      "companyBrief": "Qualtrics opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-19",
+      "segment": "MM",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "reposted": true
+    },
+    {
+      "id": "qualtrics-account-executive-higher-education-mid-market-8153230",
+      "company": "Qualtrics",
+      "role": "Account Executive - Higher Education Mid-Market",
+      "roleFamily": "AE",
+      "location": "Provo, Utah, United States",
+      "url": "https://www.qualtrics.com/careers/us/en/job/8153230?gh_jid=8153230",
+      "lookingFor": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving…",
+      "companyBrief": "Qualtrics opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-19",
+      "segment": "MM",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "reposted": true
+    },
+    {
       "id": "qualtrics-account-executive-k-12-8157858",
       "company": "Qualtrics",
       "role": "Account Executive - K-12",
@@ -6080,40 +6116,6 @@
       "roleFamily": "AE",
       "location": "Chicago, Illinois, United States",
       "url": "https://www.qualtrics.com/careers/us/en/job/8205468?gh_jid=8205468",
-      "lookingFor": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving…",
-      "companyBrief": "Qualtrics opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-08",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "quotaCarrying": true
-    },
-    {
-      "id": "qualtrics-account-executive-slg-8205465",
-      "company": "Qualtrics",
-      "role": "Account Executive - SLG",
-      "roleFamily": "AE",
-      "location": "Reston, Virginia, United States",
-      "url": "https://www.qualtrics.com/careers/us/en/job/8205465?gh_jid=8205465",
-      "lookingFor": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving…",
-      "companyBrief": "Qualtrics opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-08",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "quotaCarrying": true
-    },
-    {
-      "id": "qualtrics-account-executive-slg-8153194",
-      "company": "Qualtrics",
-      "role": "Account Executive - SLG",
-      "roleFamily": "AE",
-      "location": "Provo, Utah, United States",
-      "url": "https://www.qualtrics.com/careers/us/en/job/8153194?gh_jid=8153194",
       "lookingFor": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving…",
       "companyBrief": "Qualtrics opening listed on their Greenhouse board.",
       "postedAt": "2026-12-08",
@@ -6420,12 +6422,12 @@
       "oteText": "on-target earnings (OTE) range for full-time employees for this po"
     },
     {
-      "id": "samsara-account-executive-mid-market-tola-7608969",
+      "id": "samsara-account-executive-mid-market-tola-8304132",
       "company": "Samsara",
       "role": "Account Executive, Mid Market (TOLA)",
       "roleFamily": "AE",
-      "location": "Remote - TX; Remote - US",
-      "url": "https://www.samsara.com/company/careers/roles/7608969?gh_jid=7608969",
+      "location": "Dallas, Texas, United States; Remote - TX",
+      "url": "https://www.samsara.com/company/careers/roles/8304132?gh_jid=8304132",
       "lookingFor": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, w…",
       "companyBrief": "Samsara opening listed on their Greenhouse board.",
       "postedAt": "2026-12-17",
@@ -6727,12 +6729,12 @@
       }
     },
     {
-      "id": "smartsheet-enterprise-account-executive-state-local-government-pnw-8192452",
+      "id": "smartsheet-enterprise-account-executive-state-local-government-pnw-8204553",
       "company": "Smartsheet",
       "role": "Enterprise Account Executive - State/Local Government (PNW)",
       "roleFamily": "AE",
-      "location": "Bellevue, WA, USA",
-      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8192452",
+      "location": "Portland, OR, USA",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8204553",
       "lookingFor": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights a…",
       "companyBrief": "Smartsheet opening listed on their Greenhouse board.",
       "postedAt": "2026-12-16",
@@ -6761,12 +6763,12 @@
       }
     },
     {
-      "id": "smartsheet-enterprise-account-executive-state-local-government-pnw-8204553",
+      "id": "smartsheet-enterprise-account-executive-state-local-government-pnw-8192452",
       "company": "Smartsheet",
       "role": "Enterprise Account Executive - State/Local Government (PNW)",
       "roleFamily": "AE",
-      "location": "Portland, OR, USA",
-      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8204553",
+      "location": "Bellevue, WA, USA",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8192452",
       "lookingFor": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights a…",
       "companyBrief": "Smartsheet opening listed on their Greenhouse board.",
       "postedAt": "2026-12-16",
@@ -6867,23 +6869,6 @@
       "lookingFor": "WHY SOCURE? Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time. Our work shapes how the digital economy verifies identities, stops AI-…",
       "companyBrief": "Socure opening listed on their Ashby board.",
       "postedAt": "2026-12-07",
-      "workplace": "hybrid",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "quotaCarrying": true
-    },
-    {
-      "id": "socure-account-executive-director-big-tech-ai-03fa1a43-2341-40",
-      "company": "Socure",
-      "role": "Account Executive Director, Big Tech + AI",
-      "roleFamily": "AE",
-      "location": "Hub - San Francisco",
-      "url": "https://jobs.ashbyhq.com/socure/03fa1a43-2341-400b-b43e-f3013e4c3188",
-      "lookingFor": "WHY SOCURE? Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time. Our work shapes how the digital economy verifies identities, stops AI-…",
-      "companyBrief": "Socure opening listed on their Ashby board.",
-      "postedAt": "2026-12-16",
       "workplace": "hybrid",
       "hiringManager": {
         "source": "roster",
@@ -7084,13 +7069,13 @@
       }
     },
     {
-      "id": "stripe-account-executive-ai-sales-8332467",
+      "id": "stripe-account-executive-ai-sales-8138044",
       "company": "Stripe",
       "role": "Account Executive, AI Sales",
       "roleFamily": "AE",
       "location": "San Francisco, CA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8332467",
-      "lookingFor": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our m…",
+      "url": "https://stripe.com/jobs/search?gh_jid=8138044",
+      "lookingFor": "About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is t…",
       "companyBrief": "Stripe opening listed on their Greenhouse board.",
       "postedAt": "2026-12-15",
       "workplace": "onsite",
@@ -7100,13 +7085,13 @@
       }
     },
     {
-      "id": "stripe-account-executive-ai-sales-8138044",
+      "id": "stripe-account-executive-ai-sales-8332467",
       "company": "Stripe",
       "role": "Account Executive, AI Sales",
       "roleFamily": "AE",
       "location": "San Francisco, CA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8138044",
-      "lookingFor": "About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is t…",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332467",
+      "lookingFor": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our m…",
       "companyBrief": "Stripe opening listed on their Greenhouse board.",
       "postedAt": "2026-12-15",
       "workplace": "onsite",
@@ -8147,22 +8132,6 @@
       "oteText": "OTE (on target earnings), inclusive of base salary"
     },
     {
-      "id": "tenable-sales-development-representative-5463333008",
-      "company": "Tenable",
-      "role": "Sales Development Representative",
-      "roleFamily": "SDR",
-      "location": "UK - Office - London",
-      "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5463333008",
-      "lookingFor": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters,…",
-      "companyBrief": "Tenable opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-18",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Manager, SDR"
-      }
-    },
-    {
       "id": "tenable-sales-development-representative-5481540008",
       "company": "Tenable",
       "role": "Sales Development Representative",
@@ -8188,6 +8157,22 @@
       "lookingFor": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters,…",
       "companyBrief": "Tenable opening listed on their Greenhouse board.",
       "postedAt": "2026-09-09",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Manager, SDR"
+      }
+    },
+    {
+      "id": "tenable-sales-development-representative-5463333008",
+      "company": "Tenable",
+      "role": "Sales Development Representative",
+      "roleFamily": "SDR",
+      "location": "UK - Office - London",
+      "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5463333008",
+      "lookingFor": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters,…",
+      "companyBrief": "Tenable opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-18",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
@@ -8751,23 +8736,6 @@
       "quotaCarrying": true
     },
     {
-      "id": "airbnb-account-executive-8485188",
-      "company": "Airbnb",
-      "role": "Account Executive",
-      "roleFamily": "AE",
-      "location": "Paris, France",
-      "url": "https://careers.airbnb.com/positions/8485188?gh_jid=8485188",
-      "lookingFor": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences tha…",
-      "companyBrief": "Airbnb opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-17",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "oteText": "On-Target Earnings (OTE) basis, combining base salary with a varia"
-    },
-    {
       "id": "airbnb-account-executive-8485054",
       "company": "Airbnb",
       "role": "Account Executive",
@@ -8785,12 +8753,12 @@
       "oteText": "On-Target Earnings (OTE) basis, combining base salary with a varia"
     },
     {
-      "id": "airbnb-account-executive-8485116",
+      "id": "airbnb-account-executive-8485188",
       "company": "Airbnb",
       "role": "Account Executive",
       "roleFamily": "AE",
-      "location": "Berlin, Germany",
-      "url": "https://careers.airbnb.com/positions/8485116?gh_jid=8485116",
+      "location": "Paris, France",
+      "url": "https://careers.airbnb.com/positions/8485188?gh_jid=8485188",
       "lookingFor": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences tha…",
       "companyBrief": "Airbnb opening listed on their Greenhouse board.",
       "postedAt": "2026-12-17",
@@ -8819,12 +8787,29 @@
       "oteText": "On-Target Earnings (OTE) basis, combining base salary with a varia"
     },
     {
-      "id": "airbnb-account-executive-12-month-fixed-term-contract-8501719",
+      "id": "airbnb-account-executive-8485116",
+      "company": "Airbnb",
+      "role": "Account Executive",
+      "roleFamily": "AE",
+      "location": "Berlin, Germany",
+      "url": "https://careers.airbnb.com/positions/8485116?gh_jid=8485116",
+      "lookingFor": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences tha…",
+      "companyBrief": "Airbnb opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-17",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "oteText": "On-Target Earnings (OTE) basis, combining base salary with a varia"
+    },
+    {
+      "id": "airbnb-account-executive-12-month-fixed-term-contract-8501392",
       "company": "Airbnb",
       "role": "Account Executive (12 Month Fixed-Term Contract)",
       "roleFamily": "AE",
-      "location": "Paris, France",
-      "url": "https://careers.airbnb.com/positions/8501719?gh_jid=8501719",
+      "location": "Milan, Italy",
+      "url": "https://careers.airbnb.com/positions/8501392?gh_jid=8501392",
       "lookingFor": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences tha…",
       "companyBrief": "Airbnb opening listed on their Greenhouse board.",
       "postedAt": "2026-12-18",
@@ -8837,12 +8822,12 @@
       "travelText": "travel up to 30%"
     },
     {
-      "id": "airbnb-account-executive-12-month-fixed-term-contract-8501392",
+      "id": "airbnb-account-executive-12-month-fixed-term-contract-8501719",
       "company": "Airbnb",
       "role": "Account Executive (12 Month Fixed-Term Contract)",
       "roleFamily": "AE",
-      "location": "Milan, Italy",
-      "url": "https://careers.airbnb.com/positions/8501392?gh_jid=8501392",
+      "location": "Paris, France",
+      "url": "https://careers.airbnb.com/positions/8501719?gh_jid=8501719",
       "lookingFor": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences tha…",
       "companyBrief": "Airbnb opening listed on their Greenhouse board.",
       "postedAt": "2026-12-18",
@@ -8960,6 +8945,24 @@
       "oteText": "On-Target Earnings Pay Range</div><div class=\"pay-range\"><span>€17"
     },
     {
+      "id": "algolia-enterprise-account-executive-dach-6275590004",
+      "company": "Algolia",
+      "role": "Enterprise Account Executive, DACH",
+      "roleFamily": "AE",
+      "location": "Remote - Germany",
+      "url": "https://job-boards.greenhouse.io/algolia/jobs/6275590004",
+      "lookingFor": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Dis…",
+      "companyBrief": "Algolia opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-10",
+      "segment": "Enterprise",
+      "workplace": "remoteGlobal",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      },
+      "oteText": "On-Target Earnings Pay Range</div><div class=\"pay-range\"><span>€17"
+    },
+    {
       "id": "algolia-enterprise-account-executive-dach-6288718004",
       "company": "Algolia",
       "role": "Enterprise Account Executive, DACH",
@@ -8994,24 +8997,6 @@
         "title": "Director, AE"
       },
       "oteText": "On-Target Earnings Pay Range</div><div class=\"pay-range\"><span>£16"
-    },
-    {
-      "id": "algolia-enterprise-account-executive-dach-6275590004",
-      "company": "Algolia",
-      "role": "Enterprise Account Executive, DACH",
-      "roleFamily": "AE",
-      "location": "Remote - Germany",
-      "url": "https://job-boards.greenhouse.io/algolia/jobs/6275590004",
-      "lookingFor": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Dis…",
-      "companyBrief": "Algolia opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-10",
-      "segment": "Enterprise",
-      "workplace": "remoteGlobal",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      },
-      "oteText": "On-Target Earnings Pay Range</div><div class=\"pay-range\"><span>€17"
     },
     {
       "id": "asana-corporate-account-executive-dach-8163416",
@@ -9188,7 +9173,7 @@
       "url": "https://coreweave.com/careers/job?4690150006&board=coreweave&gh_jid=4690150006",
       "lookingFor": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines…",
       "companyBrief": "CoreWeave opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-10",
+      "postedAt": "2026-12-19",
       "workplace": "onsite",
       "hiringManager": {
         "source": "roster",
@@ -9653,6 +9638,23 @@
       }
     },
     {
+      "id": "new-relic-account-executive-enterprise-sales-5497332008",
+      "company": "New Relic",
+      "role": "Account Executive - Enterprise Sales",
+      "roleFamily": "AE",
+      "location": "Tokyo, Japan",
+      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5497332008",
+      "lookingFor": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together. As w…",
+      "companyBrief": "New Relic opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-08",
+      "segment": "Enterprise",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      }
+    },
+    {
       "id": "new-relic-account-executive-enterprise-sales-5497331008",
       "company": "New Relic",
       "role": "Account Executive - Enterprise Sales",
@@ -9669,23 +9671,6 @@
         "title": "Director, AE"
       },
       "oteText": "on target earnings (salary plus target sales incentives) for the l"
-    },
-    {
-      "id": "new-relic-account-executive-enterprise-sales-5497332008",
-      "company": "New Relic",
-      "role": "Account Executive - Enterprise Sales",
-      "roleFamily": "AE",
-      "location": "Tokyo, Japan",
-      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5497332008",
-      "lookingFor": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together. As w…",
-      "companyBrief": "New Relic opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-08",
-      "segment": "Enterprise",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      }
     },
     {
       "id": "new-relic-account-executive-enterprise-sales-japan-5465612008",
@@ -9723,23 +9708,6 @@
       "quotaCarrying": true
     },
     {
-      "id": "new-relic-senior-account-executive-enterprise-sales-5121001008",
-      "company": "New Relic",
-      "role": "Senior Account Executive - Enterprise Sales",
-      "roleFamily": "AE",
-      "location": "Berlin, Germany; Munich, Germany",
-      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5121001008",
-      "lookingFor": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together. As w…",
-      "companyBrief": "New Relic opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-17",
-      "segment": "Enterprise",
-      "workplace": "onsite",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      }
-    },
-    {
       "id": "new-relic-senior-account-executive-enterprise-sales-5417524008",
       "company": "New Relic",
       "role": "Senior Account Executive - Enterprise Sales",
@@ -9757,6 +9725,23 @@
       },
       "quotaCarrying": true,
       "oteText": "on target earnings (salary plus target sales incentives) for the l"
+    },
+    {
+      "id": "new-relic-senior-account-executive-enterprise-sales-5121001008",
+      "company": "New Relic",
+      "role": "Senior Account Executive - Enterprise Sales",
+      "roleFamily": "AE",
+      "location": "Berlin, Germany; Munich, Germany",
+      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5121001008",
+      "lookingFor": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together. As w…",
+      "companyBrief": "New Relic opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-17",
+      "segment": "Enterprise",
+      "workplace": "onsite",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      }
     },
     {
       "id": "new-relic-senior-account-executive-enterprise-sales-japan-sier-5451869008",
@@ -9908,13 +9893,13 @@
       "quotaCarrying": true
     },
     {
-      "id": "showpad-account-executive-mid-market-8434649",
+      "id": "showpad-account-executive-mid-market-8434643",
       "company": "Showpad",
       "role": "Account Executive Mid Market",
       "roleFamily": "AE",
-      "location": "Amsterdam",
-      "url": "https://job-boards.greenhouse.io/showpad/jobs/8434649",
-      "lookingFor": "Account Executive, Commercial to Enterprise (UK &; Nordics) Location: This role is based in our Amsterdam hub and covers the UK &; Nordics market. About the position As an Account Executive you will play an essential role in Showpad as you will have a massive impact on its growt…",
+      "location": "London",
+      "url": "https://job-boards.greenhouse.io/showpad/jobs/8434643",
+      "lookingFor": "Account Executive, Commercial to Enterprise (UK &; Nordics) Location: This role is based in our London office and covers the UK &; Nordics market. About the position As an Account Executive you will play an essential role in Showpad as you will have a massive impact on its growt…",
       "companyBrief": "Showpad opening listed on their Greenhouse board.",
       "postedAt": "2026-12-01",
       "segment": "MM",
@@ -9925,13 +9910,13 @@
       }
     },
     {
-      "id": "showpad-account-executive-mid-market-8434643",
+      "id": "showpad-account-executive-mid-market-8434649",
       "company": "Showpad",
       "role": "Account Executive Mid Market",
       "roleFamily": "AE",
-      "location": "London",
-      "url": "https://job-boards.greenhouse.io/showpad/jobs/8434643",
-      "lookingFor": "Account Executive, Commercial to Enterprise (UK &; Nordics) Location: This role is based in our London office and covers the UK &; Nordics market. About the position As an Account Executive you will play an essential role in Showpad as you will have a massive impact on its growt…",
+      "location": "Amsterdam",
+      "url": "https://job-boards.greenhouse.io/showpad/jobs/8434649",
+      "lookingFor": "Account Executive, Commercial to Enterprise (UK &; Nordics) Location: This role is based in our Amsterdam hub and covers the UK &; Nordics market. About the position As an Account Executive you will play an essential role in Showpad as you will have a massive impact on its growt…",
       "companyBrief": "Showpad opening listed on their Greenhouse board.",
       "postedAt": "2026-12-01",
       "segment": "MM",
@@ -10112,22 +10097,6 @@
       }
     },
     {
-      "id": "twilio-new-business-account-executive-8476045",
-      "company": "Twilio",
-      "role": "New Business Account Executive",
-      "roleFamily": "AE",
-      "location": "Remote - Singapore",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8476045",
-      "lookingFor": "Who we are ; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to ;hundreds of thousands of businesses ; and empower millions of developers worldwide to craft personalized customer experiences. Our dedicatio…",
-      "companyBrief": "Twilio opening listed on their Greenhouse board.",
-      "postedAt": "2026-12-18",
-      "workplace": "remoteGlobal",
-      "hiringManager": {
-        "source": "roster",
-        "title": "Director, AE"
-      }
-    },
-    {
       "id": "twilio-new-business-account-executive-8385420",
       "company": "Twilio",
       "role": "New Business Account Executive",
@@ -10143,6 +10112,22 @@
         "title": "Director, AE"
       },
       "travelText": "25% travel"
+    },
+    {
+      "id": "twilio-new-business-account-executive-8476045",
+      "company": "Twilio",
+      "role": "New Business Account Executive",
+      "roleFamily": "AE",
+      "location": "Remote - Singapore",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8476045",
+      "lookingFor": "Who we are ; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to ;hundreds of thousands of businesses ; and empower millions of developers worldwide to craft personalized customer experiences. Our dedicatio…",
+      "companyBrief": "Twilio opening listed on their Greenhouse board.",
+      "postedAt": "2026-12-18",
+      "workplace": "remoteGlobal",
+      "hiringManager": {
+        "source": "roster",
+        "title": "Director, AE"
+      }
     },
     {
       "id": "vanta-account-executive-japan-53e5e530-687a-47",
@@ -10519,7 +10504,7 @@
       "AE": 7
     },
     "Socure": {
-      "AE": 5
+      "AE": 4
     },
     "Tailscale": {
       "AE": 6,
@@ -11266,7 +11251,6 @@
     "postman|senior mid market account executive",
     "postman|smb account executive germany",
     "qualtrics|account executive dallas",
-    "qualtrics|account executive higher education mid market",
     "qualtrics|account executive higher education mid market ae3",
     "qualtrics|account executive life sciences",
     "qualtrics|account executive new logo dallas",
@@ -11365,6 +11349,7 @@
     "snowflake|account executive majors",
     "snowflake|account executive majors acquisition",
     "snowflake|manager sales development",
+    "socure|account executive director big tech ai",
     "socure|account executive director crypto stablecoin",
     "socure|account executive director finserv",
     "socure|account executive director fintech",
